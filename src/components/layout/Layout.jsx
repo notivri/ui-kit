@@ -21,6 +21,7 @@ const items = [
   { to: '/table', label: 'Table' },
   { to: '/dropdown', label: 'Dropdown' },
   { to: '/tooltip', label: 'Tooltip' },
+  { to: '/toast', label: 'Toast' },
 ]
 
 export function Layout() {

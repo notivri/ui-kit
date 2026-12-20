@@ -19,6 +19,7 @@ import { ModalPage } from './pages/ModalPage'
 import { TablePage } from './pages/TablePage'
 import { DropdownPage } from './pages/DropdownPage'
 import { TooltipPage } from './pages/TooltipPage'
+import { ToastPage } from './pages/ToastPage'
 
 export default function App() {
   return (
@@ -45,6 +46,7 @@ export default function App() {
               <Route path="/table" element={<TablePage />} />
               <Route path="/dropdown" element={<DropdownPage />} />
               <Route path="/tooltip" element={<TooltipPage />} />
+              <Route path="/toast" element={<ToastPage />} />
               <Route path="*" element={<Navigate to="/button" replace />} />
             </Route>
           </Routes>
