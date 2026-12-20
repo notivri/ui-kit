@@ -12,6 +12,7 @@ import { AvatarPage } from './pages/AvatarPage'
 import { CardPage } from './pages/CardPage'
 import { AlertPage } from './pages/AlertPage'
 import { ProgressPage } from './pages/ProgressPage'
+import { SkeletonPage } from './pages/SkeletonPage'
 
 export default function App() {
   return (
@@ -31,6 +32,7 @@ export default function App() {
               <Route path="/card" element={<CardPage />} />
               <Route path="/alert" element={<AlertPage />} />
               <Route path="/progress" element={<ProgressPage />} />
+              <Route path="/skeleton" element={<SkeletonPage />} />
               <Route path="*" element={<Navigate to="/button" replace />} />
             </Route>
           </Routes>
