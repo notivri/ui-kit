@@ -20,6 +20,7 @@ const items = [
   { to: '/modal', label: 'Modal' },
   { to: '/table', label: 'Table' },
   { to: '/dropdown', label: 'Dropdown' },
+  { to: '/tooltip', label: 'Tooltip' },
 ]
 
 export function Layout() {

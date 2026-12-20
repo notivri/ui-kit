@@ -1,0 +1,60 @@
+﻿.root {
+  position: relative;
+  display: inline-flex;
+}
+
+.tooltip {
+  position: absolute;
+  z-index: var(--z-tooltip);
+  max-width: 240px;
+  padding: 7px 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: #f8fafc;
+  background: #1f2937;
+  border-radius: 6px;
+  box-shadow: var(--shadow-md);
+  pointer-events: none;
+  white-space: normal;
+  width: max-content;
+  animation: fade 120ms ease;
+}
+
+[data-theme='dark'] .tooltip {
+  background: #e8edf5;
+  color: #111827;
+}
+
+.top {
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.bottom {
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.left {
+  right: calc(100% + 8px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.right {
+  left: calc(100% + 8px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

@@ -18,6 +18,7 @@ import { AccordionPage } from './pages/AccordionPage'
 import { ModalPage } from './pages/ModalPage'
 import { TablePage } from './pages/TablePage'
 import { DropdownPage } from './pages/DropdownPage'
+import { TooltipPage } from './pages/TooltipPage'
 
 export default function App() {
   return (
@@ -43,6 +44,7 @@ export default function App() {
               <Route path="/modal" element={<ModalPage />} />
               <Route path="/table" element={<TablePage />} />
               <Route path="/dropdown" element={<DropdownPage />} />
+              <Route path="/tooltip" element={<TooltipPage />} />
               <Route path="*" element={<Navigate to="/button" replace />} />
             </Route>
           </Routes>

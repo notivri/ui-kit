@@ -15,3 +15,4 @@ export { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from './
 export { Modal } from './Modal'
 export { Table, TableHead, TableBody, TableRow, TableHeaderCell, TableCell } from './Table'
 export { Dropdown, DropdownTrigger, DropdownMenu, DropdownItem, DropdownLabel, DropdownSeparator } from './Dropdown'
+export { Tooltip } from './Tooltip'
