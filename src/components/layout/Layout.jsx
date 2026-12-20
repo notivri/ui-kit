@@ -10,6 +10,7 @@ const items = [
   { to: '/checkbox', label: 'Checkbox' },
   { to: '/switch', label: 'Switch' },
   { to: '/badge', label: 'Badge' },
+  { to: '/avatar', label: 'Avatar' },
 ]
 
 export function Layout() {
