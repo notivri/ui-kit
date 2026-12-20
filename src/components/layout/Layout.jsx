@@ -13,6 +13,7 @@ const items = [
   { to: '/avatar', label: 'Avatar' },
   { to: '/card', label: 'Card' },
   { to: '/alert', label: 'Alert' },
+  { to: '/progress', label: 'Progress' },
 ]
 
 export function Layout() {
