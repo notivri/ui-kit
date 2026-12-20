@@ -25,25 +25,25 @@ export function AvatarPage() {
 
       <DemoSection title="С изображением">
         <DemoRow>
-          <Avatar size="lg" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=96&h=96&fit=crop&crop=face" name="Иван Иванов" />
-          <Avatar size="lg" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=96&h=96&fit=crop&crop=face" name="Иван Иванов" />
-          <Avatar size="lg" src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=96&h=96&fit=crop&crop=face" name="Иван Иванов" />
-          <Avatar size="lg" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&h=96&fit=crop&crop=face" name="Иван Иванов" />
+          <Avatar size="lg" src="/images/avatar.jpg" name="Иван Иванов" />
+          <Avatar size="md" src="/images/avatar.jpg" name="Иван Иванов" />
+          <Avatar size="sm" src="/images/avatar.jpg" name="Иван Иванов" />
+          <Avatar size="xl" src="/images/avatar.jpg" name="Иван Иванов" />
         </DemoRow>
       </DemoSection>
 
       <DemoSection title="Группа">
         <DemoStack>
           <AvatarGroup>
+            <Avatar src="/images/avatar.jpg" name="Иван Иванов" />
             <Avatar name="Иван Иванов" />
-            <Avatar name="Иван Иванов" />
-            <Avatar name="Иван Иванов" />
+            <Avatar src="/images/avatar.jpg" name="Иван Иванов" />
             <Avatar name="Иван Иванов" />
           </AvatarGroup>
           <AvatarGroup max={3}>
+            <Avatar src="/images/avatar.jpg" name="Иван Иванов" />
             <Avatar name="Иван Иванов" />
-            <Avatar name="Иван Иванов" />
-            <Avatar name="Иван Иванов" />
+            <Avatar src="/images/avatar.jpg" name="Иван Иванов" />
             <Avatar name="Иван Иванов" />
             <Avatar name="Иван Иванов" />
             <Avatar name="Иван Иванов" />
