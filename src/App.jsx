@@ -15,6 +15,7 @@ import { ProgressPage } from './pages/ProgressPage'
 import { SkeletonPage } from './pages/SkeletonPage'
 import { TabsPage } from './pages/TabsPage'
 import { AccordionPage } from './pages/AccordionPage'
+import { ModalPage } from './pages/ModalPage'
 
 export default function App() {
   return (
@@ -37,6 +38,7 @@ export default function App() {
               <Route path="/skeleton" element={<SkeletonPage />} />
               <Route path="/tabs" element={<TabsPage />} />
               <Route path="/accordion" element={<AccordionPage />} />
+              <Route path="/modal" element={<ModalPage />} />
               <Route path="*" element={<Navigate to="/button" replace />} />
             </Route>
           </Routes>

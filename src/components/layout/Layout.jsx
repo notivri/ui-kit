@@ -17,6 +17,7 @@ const items = [
   { to: '/skeleton', label: 'Skeleton' },
   { to: '/tabs', label: 'Tabs' },
   { to: '/accordion', label: 'Accordion' },
+  { to: '/modal', label: 'Modal' },
 ]
 
 export function Layout() {
