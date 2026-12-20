@@ -7,6 +7,7 @@ const items = [
   { to: '/button', label: 'Button' },
   { to: '/input', label: 'Input' },
   { to: '/select', label: 'Select' },
+  { to: '/checkbox', label: 'Checkbox' },
 ]
 
 export function Layout() {
