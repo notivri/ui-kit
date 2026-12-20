@@ -12,6 +12,7 @@ const items = [
   { to: '/badge', label: 'Badge' },
   { to: '/avatar', label: 'Avatar' },
   { to: '/card', label: 'Card' },
+  { to: '/alert', label: 'Alert' },
 ]
 
 export function Layout() {
