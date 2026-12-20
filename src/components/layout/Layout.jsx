@@ -11,6 +11,7 @@ const items = [
   { to: '/switch', label: 'Switch' },
   { to: '/badge', label: 'Badge' },
   { to: '/avatar', label: 'Avatar' },
+  { to: '/card', label: 'Card' },
 ]
 
 export function Layout() {

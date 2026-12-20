@@ -9,6 +9,7 @@ import { CheckboxPage } from './pages/CheckboxPage'
 import { SwitchPage } from './pages/SwitchPage'
 import { BadgePage } from './pages/BadgePage'
 import { AvatarPage } from './pages/AvatarPage'
+import { CardPage } from './pages/CardPage'
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
               <Route path="/switch" element={<SwitchPage />} />
               <Route path="/badge" element={<BadgePage />} />
               <Route path="/avatar" element={<AvatarPage />} />
+              <Route path="/card" element={<CardPage />} />
               <Route path="*" element={<Navigate to="/button" replace />} />
             </Route>
           </Routes>
