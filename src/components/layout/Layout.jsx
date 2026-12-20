@@ -19,6 +19,7 @@ const items = [
   { to: '/accordion', label: 'Accordion' },
   { to: '/modal', label: 'Modal' },
   { to: '/table', label: 'Table' },
+  { to: '/dropdown', label: 'Dropdown' },
 ]
 
 export function Layout() {
