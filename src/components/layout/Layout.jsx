@@ -8,6 +8,7 @@ const items = [
   { to: '/input', label: 'Input' },
   { to: '/select', label: 'Select' },
   { to: '/checkbox', label: 'Checkbox' },
+  { to: '/switch', label: 'Switch' },
 ]
 
 export function Layout() {
