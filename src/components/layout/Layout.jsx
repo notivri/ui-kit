@@ -1,9 +1,11 @@
-﻿import { NavLink, Outlet } from 'react-router-dom'
+import { NavLink, Outlet } from 'react-router-dom'
 import { useTheme } from '../../context/ThemeContext'
 import styles from './Layout.module.css'
 import { cx } from '../ui/cx'
 
-const items = []
+const items = [
+  { to: '/button', label: 'Button' },
+]
 
 export function Layout() {
   const { theme, toggleTheme } = useTheme()

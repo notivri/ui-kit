@@ -1,11 +1,8 @@
-﻿import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { ThemeProvider } from './context/ThemeContext'
 import { ToastProvider } from './context/ToastContext'
 import { Layout } from './components/layout/Layout'
-
-function Empty() {
-  return null
-}
+import { ButtonPage } from './pages/ButtonPage'
 
 export default function App() {
   return (
@@ -14,7 +11,9 @@ export default function App() {
         <BrowserRouter>
           <Routes>
             <Route element={<Layout />}>
-              <Route path="*" element={<Empty />} />
+              <Route path="/" element={<Navigate to="/button" replace />} />
+              <Route path="/button" element={<ButtonPage />} />
+              <Route path="*" element={<Navigate to="/button" replace />} />
             </Route>
           </Routes>
         </BrowserRouter>
