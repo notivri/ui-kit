@@ -5,6 +5,7 @@ import { cx } from '../ui/cx'
 
 const items = [
   { to: '/button', label: 'Button' },
+  { to: '/input', label: 'Input' },
 ]
 
 export function Layout() {
